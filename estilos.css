@@ -1,0 +1,55 @@
+body {
+    background-color: mistyrose;
+}
+nav {
+    background-color: lightpink;
+    width: 30%;
+    border-radius: 30px;
+    border: 5px solid deeppink;
+}
+.textos {
+    color: deeppink;
+}
+.hamster {
+    width: 400px;
+    border-radius: 150px;
+    border: 5px solid deeppink;
+}
+button{
+    padding: 15px 30px;
+    font-size: 16px;
+    color:ghostwhite;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+button:hover {
+    transform: scale(1.05);
+}
+.botonsi {
+    background: linear-gradient(45deg, green, lime);
+}
+.botonno {
+    background: linear-gradient(45deg, red, black);
+}
+
+.gatito {
+    width: 400px;
+    border-radius: 150px;
+    border: 5px solid deeppink;
+}
+
+@keyframes shake {
+  0% { transform: scale(var(--escala)) translate(0px); }
+  25% { transform: scale(var(--escala)) translate(2px, -2px); }
+  50% { transform: scale(var(--escala)) translate(-2px, 2px); }
+  75% { transform: scale(var(--escala)) translate(2px, 2px); }
+  100% { transform: scale(var(--escala)) translate(0px); }
+}
+
+.temblar {
+  animation: shake 0.1s infinite;
+}
